@@ -1,0 +1,245 @@
+{
+  "batches": 20,
+  "students": 1200,
+  "repetitions": 15,
+  "offering_id": 560,
+  "oltp_explain": {
+    "query_block": {
+      "select_id": 1,
+      "cost_info": {
+        "query_cost": "191.17"
+      },
+      "ordering_operation": {
+        "using_filesort": false,
+        "grouping_operation": {
+          "using_filesort": false,
+          "nested_loop": [
+            {
+              "table": {
+                "table_name": "cs",
+                "access_type": "ref",
+                "possible_keys": [
+                  "PRIMARY",
+                  "offering_id",
+                  "ix_sessions_offering_week"
+                ],
+                "key": "ix_sessions_offering_week",
+                "used_key_parts": [
+                  "offering_id"
+                ],
+                "key_length": "8",
+                "ref": [
+                  "const"
+                ],
+                "rows_examined_per_scan": 48,
+                "rows_produced_per_join": 48,
+                "filtered": "100.00",
+                "using_index": true,
+                "cost_info": {
+                  "read_cost": "0.96",
+                  "eval_cost": "4.80",
+                  "prefix_cost": "5.76",
+                  "data_read_per_join": "1K"
+                },
+                "used_columns": [
+                  "id",
+                  "offering_id",
+                  "week_no"
+                ]
+              }
+            },
+            {
+              "table": {
+                "table_name": "a",
+                "access_type": "ref",
+                "possible_keys": [
+                  "PRIMARY"
+                ],
+                "key": "PRIMARY",
+                "used_key_parts": [
+                  "session_id"
+                ],
+                "key_length": "8",
+                "ref": [
+                  "spp_benchmark.cs.id"
+                ],
+                "rows_examined_per_scan": 29,
+                "rows_produced_per_join": 1416,
+                "filtered": "100.00",
+                "cost_info": {
+                  "read_cost": "43.78",
+                  "eval_cost": "141.62",
+                  "prefix_cost": "191.17",
+                  "data_read_per_join": "44K"
+                },
+                "used_columns": [
+                  "session_id",
+                  "student_id",
+                  "status"
+                ]
+              }
+            }
+          ],
+          "select_list_subqueries": [
+            {
+              "dependent": true,
+              "cacheable": false,
+              "query_block": {
+                "select_id": 2,
+                "cost_info": {
+                  "query_cost": "5.95"
+                },
+                "nested_loop": [
+                  {
+                    "table": {
+                      "table_name": "m",
+                      "access_type": "ref",
+                      "possible_keys": [
+                        "PRIMARY",
+                        "offering_id"
+                      ],
+                      "key": "offering_id",
+                      "used_key_parts": [
+                        "offering_id"
+                      ],
+                      "key_length": "8",
+                      "ref": [
+                        "func"
+                      ],
+                      "rows_examined_per_scan": 11,
+                      "rows_produced_per_join": 0,
+                      "filtered": "2.50",
+                      "cost_info": {
+                        "read_cost": "2.96",
+                        "eval_cost": "0.03",
+                        "prefix_cost": "4.15",
+                        "data_read_per_join": "130"
+                      },
+                      "used_columns": [
+                        "id",
+                        "offering_id",
+                        "type",
+                        "max_marks",
+                        "week_no"
+                      ],
+                      "attached_condition": "((`spp_benchmark`.`m`.`type` = 'QUIZ') and (`spp_benchmark`.`m`.`week_no` = `spp_benchmark`.`cs`.`week_no`))"
+                    }
+                  },
+                  {
+                    "table": {
+                      "table_name": "sc",
+                      "access_type": "ref",
+                      "possible_keys": [
+                        "PRIMARY"
+                      ],
+                      "key": "PRIMARY",
+                      "used_key_parts": [
+                        "assessment_id"
+                      ],
+                      "key_length": "8",
+                      "ref": [
+                        "spp_benchmark.m.id"
+                      ],
+                      "rows_examined_per_scan": 52,
+                      "rows_produced_per_join": 15,
+                      "filtered": "100.00",
+                      "cost_info": {
+                        "read_cost": "0.26",
+                        "eval_cost": "1.55",
+                        "prefix_cost": "5.95",
+                        "data_read_per_join": "618"
+                      },
+                      "used_columns": [
+                        "assessment_id",
+                        "marks_obtained"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "oltp_ms": 2.999800000907271,
+  "warehouse_explain": {
+    "query_block": {
+      "select_id": 1,
+      "cost_info": {
+        "query_cost": "1.86"
+      },
+      "ordering_operation": {
+        "using_filesort": false,
+        "nested_loop": [
+          {
+            "table": {
+              "table_name": "o",
+              "access_type": "const",
+              "possible_keys": [
+                "PRIMARY",
+                "offering_id"
+              ],
+              "key": "offering_id",
+              "used_key_parts": [
+                "offering_id"
+              ],
+              "key_length": "8",
+              "ref": [
+                "const"
+              ],
+              "rows_examined_per_scan": 1,
+              "rows_produced_per_join": 1,
+              "filtered": "100.00",
+              "using_index": true,
+              "cost_info": {
+                "read_cost": "0.00",
+                "eval_cost": "0.10",
+                "prefix_cost": "0.00",
+                "data_read_per_join": "80"
+              },
+              "used_columns": [
+                "offering_key",
+                "offering_id"
+              ]
+            }
+          },
+          {
+            "table": {
+              "table_name": "a",
+              "access_type": "ref",
+              "possible_keys": [
+                "PRIMARY"
+              ],
+              "key": "PRIMARY",
+              "used_key_parts": [
+                "offering_key"
+              ],
+              "key_length": "8",
+              "ref": [
+                "const"
+              ],
+              "rows_examined_per_scan": 16,
+              "rows_produced_per_join": 16,
+              "filtered": "100.00",
+              "cost_info": {
+                "read_cost": "0.26",
+                "eval_cost": "1.60",
+                "prefix_cost": "1.86",
+                "data_read_per_join": "640"
+              },
+              "used_columns": [
+                "offering_key",
+                "week_no",
+                "avg_attendance_pct",
+                "avg_quiz_pct"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "warehouse_ms": 0.5555999996431638
+}

@@ -1,0 +1,626 @@
+{
+  "checkpoints": {
+    "0": {
+      "regressor": "RandomForest",
+      "classifier": "LogisticRegression",
+      "threshold": 0.5008873353565747,
+      "band_radius": 10.675739435212751,
+      "validation_mae": {
+        "Ridge": 7.503617511969128,
+        "RandomForest": 7.335242957902261
+      },
+      "validation_auc": {
+        "LogisticRegression": 0.8775000000000001,
+        "RandomForest": 0.8775
+      },
+      "train_terms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "validation_term": 9,
+      "test_term": 10,
+      "regression": {
+        "Ridge": {
+          "mae": 3.820236422593142,
+          "rmse": 4.703325001168331,
+          "r2": 0.9256715785173218
+        },
+        "RandomForest": {
+          "mae": 2.9475127374166408,
+          "rmse": 3.6727387501414834,
+          "r2": 0.9546763366887184
+        }
+      },
+      "classification": {
+        "LogisticRegression": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 0.9999999999999999,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              0,
+              45
+            ]
+          ],
+          "threshold": 0.5008873353565747
+        },
+        "RandomForest": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              0,
+              45
+            ]
+          ],
+          "threshold": 0.49924954430038476
+        }
+      },
+      "validation_recall": 1.0
+    },
+    "4": {
+      "regressor": "RandomForest",
+      "classifier": "LogisticRegression",
+      "threshold": 0.9624787373240865,
+      "band_radius": 4.832097910745084,
+      "validation_mae": {
+        "Ridge": 4.180226879360883,
+        "RandomForest": 3.4625844203204204
+      },
+      "validation_auc": {
+        "LogisticRegression": 0.9831999999999999,
+        "RandomForest": 0.9733111111111111
+      },
+      "train_terms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "validation_term": 9,
+      "test_term": 10,
+      "regression": {
+        "Ridge": {
+          "mae": 3.4621973611831036,
+          "rmse": 4.918130594860681,
+          "r2": 0.9187272333881724
+        },
+        "RandomForest": {
+          "mae": 2.6993238142646345,
+          "rmse": 3.5923573082021183,
+          "r2": 0.956638531323615
+        }
+      },
+      "classification": {
+        "LogisticRegression": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              0,
+              45
+            ]
+          ],
+          "threshold": 0.9624787373240865
+        },
+        "RandomForest": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              0,
+              45
+            ]
+          ],
+          "threshold": 0.9370987750022334
+        }
+      },
+      "validation_recall": 0.8
+    },
+    "6": {
+      "regressor": "RandomForest",
+      "classifier": "RandomForest",
+      "threshold": 0.9539777096893528,
+      "band_radius": 4.124396495595918,
+      "validation_mae": {
+        "Ridge": 3.0329780091494327,
+        "RandomForest": 2.6034659322957467
+      },
+      "validation_auc": {
+        "LogisticRegression": 0.9998666666666667,
+        "RandomForest": 1.0
+      },
+      "train_terms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "validation_term": 9,
+      "test_term": 10,
+      "regression": {
+        "Ridge": {
+          "mae": 3.0588467194421063,
+          "rmse": 3.977309273317984,
+          "r2": 0.9468475049115485
+        },
+        "RandomForest": {
+          "mae": 2.5713197952608957,
+          "rmse": 3.370636079559397,
+          "r2": 0.9618259128338971
+        }
+      },
+      "classification": {
+        "LogisticRegression": {
+          "precision": 1.0,
+          "recall": 0.9555555555555556,
+          "f1": 0.9772727272727273,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              2,
+              43
+            ]
+          ],
+          "threshold": 0.9979106371091593
+        },
+        "RandomForest": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              0,
+              45
+            ]
+          ],
+          "threshold": 0.9539777096893528
+        }
+      },
+      "validation_recall": 0.8
+    },
+    "8": {
+      "regressor": "RandomForest",
+      "classifier": "RandomForest",
+      "threshold": 0.9893122162169804,
+      "band_radius": 3.3945427635882615,
+      "validation_mae": {
+        "Ridge": 2.2846859365337124,
+        "RandomForest": 2.1877392351636917
+      },
+      "validation_auc": {
+        "LogisticRegression": 0.9999777777777777,
+        "RandomForest": 1.0
+      },
+      "train_terms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "validation_term": 9,
+      "test_term": 10,
+      "regression": {
+        "Ridge": {
+          "mae": 2.2945997438061907,
+          "rmse": 2.989235082187808,
+          "r2": 0.9699762405692257
+        },
+        "RandomForest": {
+          "mae": 2.2361138117252466,
+          "rmse": 2.901071969349018,
+          "r2": 0.9717211375073517
+        }
+      },
+      "classification": {
+        "LogisticRegression": {
+          "precision": 1.0,
+          "recall": 0.9777777777777777,
+          "f1": 0.9887640449438202,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              1,
+              44
+            ]
+          ],
+          "threshold": 0.9992003517096876
+        },
+        "RandomForest": {
+          "precision": 1.0,
+          "recall": 0.9555555555555556,
+          "f1": 0.9772727272727273,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              2,
+              43
+            ]
+          ],
+          "threshold": 0.9893122162169804
+        }
+      },
+      "validation_recall": 0.8
+    },
+    "10": {
+      "regressor": "RandomForest",
+      "classifier": "LogisticRegression",
+      "threshold": 0.9991059658391703,
+      "band_radius": 3.4349678794429925,
+      "validation_mae": {
+        "Ridge": 2.2585078141578796,
+        "RandomForest": 2.2098480717283016
+      },
+      "validation_auc": {
+        "LogisticRegression": 1.0,
+        "RandomForest": 1.0
+      },
+      "train_terms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "validation_term": 9,
+      "test_term": 10,
+      "regression": {
+        "Ridge": {
+          "mae": 2.214006752642166,
+          "rmse": 2.8694917744959807,
+          "r2": 0.9723334568498375
+        },
+        "RandomForest": {
+          "mae": 2.1950130827332925,
+          "rmse": 2.8378685178862044,
+          "r2": 0.9729398954157131
+        }
+      },
+      "classification": {
+        "LogisticRegression": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              3,
+              42
+            ]
+          ],
+          "threshold": 0.9991059658391703
+        },
+        "RandomForest": {
+          "precision": 1.0,
+          "recall": 0.8888888888888888,
+          "f1": 0.9411764705882353,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              5,
+              40
+            ]
+          ],
+          "threshold": 0.9941479721225729
+        }
+      },
+      "validation_recall": 0.8
+    },
+    "12": {
+      "regressor": "RandomForest",
+      "classifier": "LogisticRegression",
+      "threshold": 0.9989780569218654,
+      "band_radius": 3.2835885790342534,
+      "validation_mae": {
+        "Ridge": 2.0796693489370135,
+        "RandomForest": 2.0732402189019012
+      },
+      "validation_auc": {
+        "LogisticRegression": 1.0,
+        "RandomForest": 1.0
+      },
+      "train_terms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "validation_term": 9,
+      "test_term": 10,
+      "regression": {
+        "Ridge": {
+          "mae": 2.077298443413855,
+          "rmse": 2.7040455848776106,
+          "r2": 0.9754318221230136
+        },
+        "RandomForest": {
+          "mae": 2.195073138143448,
+          "rmse": 2.7813539445169786,
+          "r2": 0.9740069376509458
+        }
+      },
+      "classification": {
+        "LogisticRegression": {
+          "precision": 1.0,
+          "recall": 0.9111111111111111,
+          "f1": 0.9534883720930233,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              4,
+              41
+            ]
+          ],
+          "threshold": 0.9989780569218654
+        },
+        "RandomForest": {
+          "precision": 1.0,
+          "recall": 0.9111111111111111,
+          "f1": 0.9534883720930233,
+          "roc_auc": 1.0,
+          "confusion_matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              4,
+              41
+            ]
+          ],
+          "threshold": 0.9956096589111871
+        }
+      },
+      "validation_recall": 0.8
+    }
+  },
+  "confusion": [
+    {
+      "checkpoint": 0,
+      "model": "LogisticRegression",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          45
+        ]
+      ]
+    },
+    {
+      "checkpoint": 0,
+      "model": "RandomForest",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          45
+        ]
+      ]
+    },
+    {
+      "checkpoint": 4,
+      "model": "LogisticRegression",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          45
+        ]
+      ]
+    },
+    {
+      "checkpoint": 4,
+      "model": "RandomForest",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          45
+        ]
+      ]
+    },
+    {
+      "checkpoint": 6,
+      "model": "LogisticRegression",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          2,
+          43
+        ]
+      ]
+    },
+    {
+      "checkpoint": 6,
+      "model": "RandomForest",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          45
+        ]
+      ]
+    },
+    {
+      "checkpoint": 8,
+      "model": "LogisticRegression",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          1,
+          44
+        ]
+      ]
+    },
+    {
+      "checkpoint": 8,
+      "model": "RandomForest",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          2,
+          43
+        ]
+      ]
+    },
+    {
+      "checkpoint": 10,
+      "model": "LogisticRegression",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          3,
+          42
+        ]
+      ]
+    },
+    {
+      "checkpoint": 10,
+      "model": "RandomForest",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          5,
+          40
+        ]
+      ]
+    },
+    {
+      "checkpoint": 12,
+      "model": "LogisticRegression",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          4,
+          41
+        ]
+      ]
+    },
+    {
+      "checkpoint": 12,
+      "model": "RandomForest",
+      "matrix": [
+        [
+          255,
+          0
+        ],
+        [
+          4,
+          41
+        ]
+      ]
+    }
+  ],
+  "lead_time_median": 16.0,
+  "lead_time_coverage": 1.0
+}

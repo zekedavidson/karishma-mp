@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T17:04:30.779Z",
+  "title": "Design System: Semester",
+  "extensions": {
+    "colorMeta": {
+      "pine": {
+        "role": "primary",
+        "displayName": "Pine",
+        "tonalRamp": [
+          "oklch(15% 0.0486 171.98)",
+          "oklch(26% 0.0486 171.98)",
+          "oklch(38% 0.0486 171.98)",
+          "oklch(49% 0.0486 171.98)",
+          "oklch(61% 0.0486 171.98)",
+          "oklch(72% 0.0486 171.98)",
+          "oklch(84% 0.0486 171.98)",
+          "oklch(95% 0.0486 171.98)"
+        ]
+      },
+      "pine-deep": {
+        "role": "primary",
+        "displayName": "Deep Pine",
+        "tonalRamp": [
+          "oklch(15% 0.0391 173.36)",
+          "oklch(26% 0.0391 173.36)",
+          "oklch(38% 0.0391 173.36)",
+          "oklch(49% 0.0391 173.36)",
+          "oklch(61% 0.0391 173.36)",
+          "oklch(72% 0.0391 173.36)",
+          "oklch(84% 0.0391 173.36)",
+          "oklch(95% 0.0391 173.36)"
+        ]
+      },
+      "green": {
+        "role": "primary",
+        "displayName": "Academic Green",
+        "tonalRamp": [
+          "oklch(15% 0.0689 167.74)",
+          "oklch(26% 0.0689 167.74)",
+          "oklch(38% 0.0689 167.74)",
+          "oklch(49% 0.0689 167.74)",
+          "oklch(61% 0.0689 167.74)",
+          "oklch(72% 0.0689 167.74)",
+          "oklch(84% 0.0689 167.74)",
+          "oklch(95% 0.0689 167.74)"
+        ]
+      },
+      "leaf": {
+        "role": "primary",
+        "displayName": "Pale Leaf",
+        "tonalRamp": [
+          "oklch(15% 0.0692 124.68)",
+          "oklch(26% 0.0692 124.68)",
+          "oklch(38% 0.0692 124.68)",
+          "oklch(49% 0.0692 124.68)",
+          "oklch(61% 0.0692 124.68)",
+          "oklch(72% 0.0692 124.68)",
+          "oklch(84% 0.0692 124.68)",
+          "oklch(95% 0.0692 124.68)"
+        ]
+      },
+      "chart-primary": {
+        "role": "primary",
+        "displayName": "Chart Green",
+        "tonalRamp": [
+          "oklch(15% 0.0726 162.59)",
+          "oklch(26% 0.0726 162.59)",
+          "oklch(38% 0.0726 162.59)",
+          "oklch(49% 0.0726 162.59)",
+          "oklch(61% 0.0726 162.59)",
+          "oklch(72% 0.0726 162.59)",
+          "oklch(84% 0.0726 162.59)",
+          "oklch(95% 0.0726 162.59)"
+        ]
+      },
+      "chart-quiz": {
+        "role": "primary",
+        "displayName": "Quiz Olive",
+        "tonalRamp": [
+          "oklch(15% 0.0871 121.75)",
+          "oklch(26% 0.0871 121.75)",
+          "oklch(38% 0.0871 121.75)",
+          "oklch(49% 0.0871 121.75)",
+          "oklch(61% 0.0871 121.75)",
+          "oklch(72% 0.0871 121.75)",
+          "oklch(84% 0.0871 121.75)",
+          "oklch(95% 0.0871 121.75)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0041 121.56)",
+          "oklch(26% 0.0041 121.56)",
+          "oklch(38% 0.0041 121.56)",
+          "oklch(49% 0.0041 121.56)",
+          "oklch(61% 0.0041 121.56)",
+          "oklch(72% 0.0041 121.56)",
+          "oklch(84% 0.0041 121.56)",
+          "oklch(95% 0.0041 121.56)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26% 0.0000 0.00)",
+          "oklch(38% 0.0000 0.00)",
+          "oklch(49% 0.0000 0.00)",
+          "oklch(61% 0.0000 0.00)",
+          "oklch(72% 0.0000 0.00)",
+          "oklch(84% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0266 164.12)",
+          "oklch(26% 0.0266 164.12)",
+          "oklch(38% 0.0266 164.12)",
+          "oklch(49% 0.0266 164.12)",
+          "oklch(61% 0.0266 164.12)",
+          "oklch(72% 0.0266 164.12)",
+          "oklch(84% 0.0266 164.12)",
+          "oklch(95% 0.0266 164.12)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0209 155.41)",
+          "oklch(26% 0.0209 155.41)",
+          "oklch(38% 0.0209 155.41)",
+          "oklch(49% 0.0209 155.41)",
+          "oklch(61% 0.0209 155.41)",
+          "oklch(72% 0.0209 155.41)",
+          "oklch(84% 0.0209 155.41)",
+          "oklch(95% 0.0209 155.41)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15% 0.0119 133.38)",
+          "oklch(26% 0.0119 133.38)",
+          "oklch(38% 0.0119 133.38)",
+          "oklch(49% 0.0119 133.38)",
+          "oklch(61% 0.0119 133.38)",
+          "oklch(72% 0.0119 133.38)",
+          "oklch(84% 0.0119 133.38)",
+          "oklch(95% 0.0119 133.38)"
+        ]
+      },
+      "sage": {
+        "role": "neutral",
+        "displayName": "Pale Sage",
+        "tonalRamp": [
+          "oklch(15% 0.0142 128.63)",
+          "oklch(26% 0.0142 128.63)",
+          "oklch(38% 0.0142 128.63)",
+          "oklch(49% 0.0142 128.63)",
+          "oklch(61% 0.0142 128.63)",
+          "oklch(72% 0.0142 128.63)",
+          "oklch(84% 0.0142 128.63)",
+          "oklch(95% 0.0142 128.63)"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Watch Amber",
+        "tonalRamp": [
+          "oklch(15% 0.1085 71.17)",
+          "oklch(26% 0.1085 71.17)",
+          "oklch(38% 0.1085 71.17)",
+          "oklch(49% 0.1085 71.17)",
+          "oklch(61% 0.1085 71.17)",
+          "oklch(72% 0.1085 71.17)",
+          "oklch(84% 0.1085 71.17)",
+          "oklch(95% 0.1085 71.17)"
+        ]
+      },
+      "amber-bg": {
+        "role": "secondary",
+        "displayName": "Pale Amber",
+        "tonalRamp": [
+          "oklch(15% 0.0348 87.07)",
+          "oklch(26% 0.0348 87.07)",
+          "oklch(38% 0.0348 87.07)",
+          "oklch(49% 0.0348 87.07)",
+          "oklch(61% 0.0348 87.07)",
+          "oklch(72% 0.0348 87.07)",
+          "oklch(84% 0.0348 87.07)",
+          "oklch(95% 0.0348 87.07)"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Attention Red",
+        "tonalRamp": [
+          "oklch(15% 0.1261 31.77)",
+          "oklch(26% 0.1261 31.77)",
+          "oklch(38% 0.1261 31.77)",
+          "oklch(49% 0.1261 31.77)",
+          "oklch(61% 0.1261 31.77)",
+          "oklch(72% 0.1261 31.77)",
+          "oklch(84% 0.1261 31.77)",
+          "oklch(95% 0.1261 31.77)"
+        ]
+      },
+      "red-bg": {
+        "role": "secondary",
+        "displayName": "Pale Terracotta",
+        "tonalRamp": [
+          "oklch(15% 0.0167 40.80)",
+          "oklch(26% 0.0167 40.80)",
+          "oklch(38% 0.0167 40.80)",
+          "oklch(49% 0.0167 40.80)",
+          "oklch(61% 0.0167 40.80)",
+          "oklch(72% 0.0167 40.80)",
+          "oklch(84% 0.0167 40.80)",
+          "oklch(95% 0.0167 40.80)"
+        ]
+      },
+      "track-ink": {
+        "role": "secondary",
+        "displayName": "Track Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0762 149.29)",
+          "oklch(26% 0.0762 149.29)",
+          "oklch(38% 0.0762 149.29)",
+          "oklch(49% 0.0762 149.29)",
+          "oklch(61% 0.0762 149.29)",
+          "oklch(72% 0.0762 149.29)",
+          "oklch(84% 0.0762 149.29)",
+          "oklch(95% 0.0762 149.29)"
+        ]
+      },
+      "track": {
+        "role": "secondary",
+        "displayName": "Track Sage",
+        "tonalRamp": [
+          "oklch(15% 0.0637 139.90)",
+          "oklch(26% 0.0637 139.90)",
+          "oklch(38% 0.0637 139.90)",
+          "oklch(49% 0.0637 139.90)",
+          "oklch(61% 0.0637 139.90)",
+          "oklch(72% 0.0637 139.90)",
+          "oklch(84% 0.0637 139.90)",
+          "oklch(95% 0.0637 139.90)"
+        ]
+      },
+      "watch": {
+        "role": "secondary",
+        "displayName": "Watch Amber Fill",
+        "tonalRamp": [
+          "oklch(15% 0.1169 81.09)",
+          "oklch(26% 0.1169 81.09)",
+          "oklch(38% 0.1169 81.09)",
+          "oklch(49% 0.1169 81.09)",
+          "oklch(61% 0.1169 81.09)",
+          "oklch(72% 0.1169 81.09)",
+          "oklch(84% 0.1169 81.09)",
+          "oklch(95% 0.1169 81.09)"
+        ]
+      },
+      "attention": {
+        "role": "secondary",
+        "displayName": "Attention Terracotta",
+        "tonalRamp": [
+          "oklch(15% 0.1126 34.40)",
+          "oklch(26% 0.1126 34.40)",
+          "oklch(38% 0.1126 34.40)",
+          "oklch(49% 0.1126 34.40)",
+          "oklch(61% 0.1126 34.40)",
+          "oklch(72% 0.1126 34.40)",
+          "oklch(84% 0.1126 34.40)",
+          "oklch(95% 0.1126 34.40)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Page headline",
+        "purpose": "Page titles; 27px at widths of 1200px and below."
+      },
+      "title": {
+        "displayName": "Panel title",
+        "purpose": "Panel and section titles; 16px for mobile panel titles."
+      },
+      "body": {
+        "displayName": "Interface body",
+        "purpose": "General reading; paragraphs capped at 75ch."
+      },
+      "label": {
+        "displayName": "Compact label",
+        "purpose": "Field labels and concise interface context."
+      },
+      "action": {
+        "displayName": "Action label",
+        "purpose": "Compact primary and secondary buttons."
+      },
+      "metric": {
+        "displayName": "Summary metric",
+        "purpose": "Tabular summary values; 24px at 1000px and below, 25px at 720px and below."
+      }
+    },
+    "shadows": [
+      {
+        "name": "foreground",
+        "value": "0 12px 32px rgb(21 45 33 / .09)",
+        "purpose": "Dialog, toast, and open mobile sidebar; routine panels remain flat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "navigation",
+        "value": "transform .2s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Mobile sidebar entry and exit."
+      },
+      {
+        "name": "toast",
+        "value": "transform .25s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Toast entry and exit."
+      },
+      {
+        "name": "loading",
+        "value": "spin .8s linear infinite",
+        "purpose": "Loading indicator; @keyframes spin rotates to 360deg."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}",
+        "purpose": "The built global reduced-motion override."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "max-width:720px"
+      },
+      {
+        "name": "stacked-panels",
+        "value": "max-width:1000px"
+      },
+      {
+        "name": "compact-desktop",
+        "value": "max-width:1200px"
+      },
+      {
+        "name": "large-screen",
+        "value": "min-width:1600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The compact pine action for the current task.",
+      "html": "<button class=\"ds-button ds-primary\">Save changes</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;padding:9px 15px;border:1px solid transparent;border-radius:7px;font:600 12px/1.4 'Segoe UI',system-ui,sans-serif;white-space:nowrap;text-decoration:none;cursor:pointer}.ds-button:disabled{opacity:.55;cursor:wait}.ds-primary{background:var(--pine,#163d32);color:#fff}.ds-primary:hover{background:#285344}.ds-button:focus-visible{outline:3px solid #8eac58;outline-offset:4px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Bordered white action beside the primary task.",
+      "html": "<button class=\"ds-button ds-secondary\">Export CSV</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;padding:9px 15px;border:1px solid transparent;border-radius:7px;font:600 12px/1.4 'Segoe UI',system-ui,sans-serif;white-space:nowrap;text-decoration:none;cursor:pointer}.ds-button:disabled{opacity:.55;cursor:wait}.ds-secondary{background:#fff;color:var(--ink,#24352d);border-color:var(--line,#e2e7df)}.ds-secondary:hover{background:var(--sage,#eef3e9)}.ds-button:focus-visible{outline:3px solid #8eac58;outline-offset:4px}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Low-emphasis green action within evidence.",
+      "html": "<button class=\"ds-button ds-ghost\">View subject</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;padding:9px 15px;border:1px solid transparent;border-radius:7px;font:600 12px/1.4 'Segoe UI',system-ui,sans-serif;white-space:nowrap;text-decoration:none;cursor:pointer}.ds-button:disabled{opacity:.55;cursor:wait}.ds-ghost{background:transparent;color:var(--green,#2c6551);padding:5px 0;min-height:30px}.ds-ghost:hover{background:transparent}.ds-button:focus-visible{outline:3px solid #8eac58;outline-offset:4px}"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Attention-red confirmation for finalizing an offering.",
+      "html": "<button class=\"ds-button ds-danger\">Finalize offering</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;padding:9px 15px;border:1px solid transparent;border-radius:7px;font:600 12px/1.4 'Segoe UI',system-ui,sans-serif;white-space:nowrap;text-decoration:none;cursor:pointer}.ds-button:disabled{opacity:.55;cursor:wait}.ds-danger{background:var(--red,#a04434);color:#fff}.ds-danger:hover{background:var(--red,#a04434)}.ds-button:focus-visible{outline:3px solid #8eac58;outline-offset:4px}"
+    },
+    {
+      "name": "Labeled Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "A compact field with its label and visible keyboard focus.",
+      "html": "<label class=\"ds-field\"><span>Offering name</span><input type=\"text\" value=\"C Programming · A\"></label>",
+      "css": ".ds-field{display:grid;gap:6px;min-width:0;font:500 12px/1.55 'Segoe UI',system-ui,sans-serif;color:var(--ink,#24352d)}.ds-field input{padding:10px 12px;border:1px solid #cfd8cd;border-radius:7px;background:#fff;color:var(--ink,#24352d);width:100%;min-height:41px;font:400 13px/1.55 'Segoe UI',system-ui,sans-serif}.ds-field input:focus-visible{outline:3px solid #8eac58;outline-offset:4px}"
+    },
+    {
+      "name": "Sidebar Navigation",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Pine navigation with an explicit current-page treatment.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Example navigation\"><a class=\"ds-nav-active\" href=\"#overview\" aria-current=\"page\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z\"/></svg>Overview</a><a href=\"#offerings\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 4h6a3 3 0 0 1 3 3v14a4 4 0 0 0-4-3H3zm18 0h-6a3 3 0 0 0-3 3v14a4 4 0 0 1 4-3h5z\"/></svg>My offerings</a></nav>",
+      "css": ".ds-nav{display:grid;gap:6px;width:192px;padding:20px;background:var(--pine,#163d32);font:500 14px/1.55 'Segoe UI',system-ui,sans-serif}.ds-nav a{display:flex;align-items:center;gap:12px;min-height:46px;padding:11px 14px;text-decoration:none;border-radius:8px;color:#d0dfd4}.ds-nav a:hover{background:#234c3f;color:#fff}.ds-nav a.ds-nav-active{background:var(--leaf,#d3e6b4);color:var(--pine-deep,#102e26)}.ds-nav a:focus-visible{outline:3px solid #8eac58;outline-offset:4px}.ds-nav svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}.ds-nav-active svg{stroke-width:2}"
+    },
+    {
+      "name": "Support Badges",
+      "kind": "chip",
+      "refersTo": "badge-attention",
+      "description": "Status text and SVG icons accompany the support colors.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-badge ds-attention\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 2 21h20L12 3zm0 6v5m0 3h.01\"/></svg>Needs attention</span><span class=\"ds-badge ds-watch\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 7v5l3 2m7-2a10 10 0 1 1-20 0 10 10 0 0 1 20 0\"/></svg>Keep an eye</span><span class=\"ds-badge ds-track\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m5 12 4 4L19 6\"/></svg>On track</span></div>",
+      "css": ".ds-badges{display:flex;flex-wrap:wrap;gap:8px}.ds-badge{display:inline-flex;align-items:center;gap:5px;font:600 10px/1.5 'Segoe UI',system-ui,sans-serif;white-space:nowrap;padding:4px 8px;border-radius:5px}.ds-attention{background:var(--red-bg,#fbede8);color:var(--red,#a04434)}.ds-watch{background:var(--amber-bg,#fff4db);color:var(--amber,#936011)}.ds-track{background:var(--sage,#eef3e9);color:#3e6b47}.ds-badge svg{width:12px;height:12px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}"
+    },
+    {
+      "name": "Evidence Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat evidence surface with a quiet advisory inset.",
+      "html": "<section class=\"ds-panel\"><header class=\"ds-panel-heading\"><h2>A closer look</h2><p>Support status at the latest checkpoint</p></header><div class=\"ds-advisory\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 8h.01M11 12h1v5m10-5a10 10 0 1 1-20 0 10 10 0 0 1 20 0\"/></svg><p>A flag is an invitation to check in. Look at the reasons together before deciding on a next step.</p></div></section>",
+      "css": ".ds-panel{background:#fff;border:1px solid var(--line,#e2e7df);border-radius:var(--radius,14px);padding:24px;min-width:0;color:var(--ink,#24352d);font:400 14px/1.55 'Segoe UI',system-ui,sans-serif}.ds-panel-heading{margin-bottom:22px}.ds-panel h2{margin:0;font-size:18px;font-weight:650;letter-spacing:-.02em;line-height:1.25;text-wrap:balance}.ds-panel-heading p{margin:4px 0 0;font-size:12px;color:var(--muted,#647168)}.ds-advisory{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;background:var(--sage,#eef3e9);color:#49634c;border-radius:8px;font-size:12px;line-height:1.65;margin-top:18px}.ds-advisory p{margin:0;max-width:75ch}.ds-advisory svg{width:17px;height:17px;flex:none;margin-top:2px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}@media(max-width:1200px){.ds-panel{padding:20px}}@media(max-width:720px){.ds-panel{padding:19px}.ds-panel h2{font-size:16px}.ds-panel-heading{margin-bottom:15px}}"
+    },
+    {
+      "name": "Chart Series Key",
+      "kind": "custom",
+      "description": "The implemented chart distinction: solid circles for attendance, dashed rotated squares for quiz averages.",
+      "html": "<figure class=\"ds-chart-key\"><svg viewBox=\"0 0 300 88\" role=\"img\" aria-label=\"Attendance uses a solid green line with circular points; quiz average uses a dashed olive line with rotated-square points.\"><path d=\"M8 20H292M8 44H292M8 68H292\" stroke=\"#edf1e9\"/><path d=\"M12 25L80 20 148 32 216 18 284 24\" fill=\"none\" stroke=\"#326a51\" stroke-width=\"2\"/><g fill=\"#326a51\"><circle cx=\"12\" cy=\"25\" r=\"2\"/><circle cx=\"80\" cy=\"20\" r=\"2\"/><circle cx=\"148\" cy=\"32\" r=\"2\"/><circle cx=\"216\" cy=\"18\" r=\"2\"/><circle cx=\"284\" cy=\"24\" r=\"2\"/></g><path d=\"M12 60L80 55 148 57 216 53 284 59\" fill=\"none\" stroke=\"#7b8c4f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><g fill=\"#7b8c4f\"><path d=\"m12 57 3 3-3 3-3-3zm68-5 3 3-3 3-3-3zm68 2 3 3-3 3-3-3zm68-4 3 3-3 3-3-3zm68 6 3 3-3 3-3-3z\"/></g></svg><figcaption><span>Attendance · solid / circle</span><span>Quiz average · dashed / diamond</span></figcaption><details><summary>View chart data as a table</summary><table><caption>Illustrative series key</caption><thead><tr><th>Week</th><th>Attendance</th><th>Quiz average</th></tr></thead><tbody><tr><td>W1</td><td>86%</td><td>50%</td></tr><tr><td>W2</td><td>91%</td><td>55%</td></tr></tbody></table></details></figure>",
+      "css": ".ds-chart-key{margin:0;color:var(--muted,#647168);font:400 10px/1.55 'Segoe UI',system-ui,sans-serif}.ds-chart-key>svg{display:block;width:100%;max-width:400px}.ds-chart-key figcaption{display:flex;flex-wrap:wrap;gap:15px;margin:8px 0 15px}.ds-chart-key summary{cursor:pointer;font-size:11px;padding:5px 0}.ds-chart-key summary:focus-visible{outline:3px solid #8eac58;outline-offset:4px}.ds-chart-key table{border-collapse:collapse;width:100%;font-size:11px}.ds-chart-key th,.ds-chart-key td{text-align:left;padding:8px;border-bottom:1px solid var(--line,#e2e7df);font-variant-numeric:tabular-nums}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Academic Advising Register",
+    "overview": "Semester is a calm academic workspace: pine navigation frames a warm white working area, with compact evidence, clear charts, and supportive actions close together. The user confirmed this direction and a code-led implementation.\n\nThe built system favors readable records and restrained surfaces. Estimates remain advisory, carry uncertainty, and lead toward support; risk colors accompany words and icons. The working name is Semester; the project description is Student Performance Predictor.",
+    "keyCharacteristics": [
+      "Pine navigation and a paper workspace.",
+      "Compact Segoe UI hierarchy and aligned numeric records.",
+      "Clear, distinguishable charts with table alternatives.",
+      "Supportive status language and responsive stacking."
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Pairing Rule",
+        "body": "Support states use text and an icon alongside color; chart series use labels and different line or point treatments.",
+        "section": "colors"
+      },
+      {
+        "name": "The Compact Hierarchy Rule",
+        "body": "Establish priority through size, weight, placement, and whitespace within the shared interface family.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Workspace Rule",
+        "body": "Keep routine evidence panels flat; reserve elevation for temporary foreground UI.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep pine navigation, the paper workspace, and white evidence panels in their established roles.",
+      "Do pair support colors with words and icons, and show estimates with their uncertainty.",
+      "Do preserve the solid green and dashed olive chart distinction and the chart table alternative.",
+      "Do stack panels and forms at the built breakpoints, retaining local scrolling for wide records.",
+      "Do preserve visible keyboard focus and the mobile drawer’s focus and inert behavior."
+    ],
+    "donts": [
+      "Don't communicate a support state through color alone.",
+      "Don't present an estimate as a penalty or a certainty.",
+      "Don't add shadows to routine evidence panels.",
+      "Don't hide wide table columns to fit the mobile viewport."
+    ]
+  }
+}

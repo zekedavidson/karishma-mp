@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+.tools/
+.mysql/
+**/__pycache__/
+.pytest_cache/
+backend/target/
+ml-service/models/
+samples/seed_generated.sql
+samples/import_*.csv
+samples/edge_cases.csv
+samples/benchmark/
+*.log
+*.pid
+.impeccable/review/
